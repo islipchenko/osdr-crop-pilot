@@ -1,6 +1,6 @@
 # Does the Arabidopsis spaceflight response predict crop responses? Pilot analysis
 
-Pilot analysis supporting a Space Crops track proposal to NASA's Data to Discovery Challenge (DrivenData competition 314). Team: BluHatch Research.
+Pilot analysis supporting a Space Crops track proposal to NASA's Data to Discovery Challenge (DrivenData competition 314). Team BluHatch Research: Alexandra Lauren Confair (lead), Illia Slipchenko. Analysis designed and directed by Illia Slipchenko.
 
 It tests whether the Arabidopsis spaceflight transcriptome signature predicts the flight response of tomato grown on the ISS, using only public OSDR data and GeneLab-processed tables.
 
@@ -52,7 +52,7 @@ Total run time is a few minutes on a laptop. The OSD-37 and OSD-427 differential
 
 ## AI use
 
-The scripts and this README were written with Claude (Anthropic, Claude Fable 5.1) on 16 December 2026, and reviewed by the authors. This is disclosed in the proposal's AI use statement.
+Illia Slipchenko designed the analysis, chose the datasets and robustness checks, and reviewed each result. Claude (Anthropic, Claude Fable 5.1) was used on 16 December 2026 as a coding and drafting assistant to implement the scripts to his specification and to draft this README. The authors reviewed the code and text and are responsible for them. This is disclosed in the proposal's AI use statement.
 
 ## License
 
